@@ -553,8 +553,8 @@ This mod backported all possible changes inspired by Diablo II: Resurrected to D
 - `Isenhart's Lightbrand`
     - **Broad Sword**
     - Increased Attack Speed increased from +20% to **+40%**
-    - Added **+5-495 Attack Rating (Based on Character Level)**
-    - Removed ~~2-Piece Set Bonus +5-495 Attack Rating (Based on Character Level)~~
+    - +5-495 Attack Rating (Based on Character Level)
+        - Removed ~~2 pieces bonus~~
     - Added **+2-198 To Maximum Damage (Based on Character Level)**
         - 3 pieces bonus
 - `Isenhart's Parry`
