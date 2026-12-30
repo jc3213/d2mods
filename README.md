@@ -254,7 +254,7 @@ This mod backported all possible changes inspired by Diablo II: Resurrected to D
     - `Grim Ward`
         - Gains **Slows Enemy: 11%-75%**
         - Gains **Enemy Damage Taken: 20%**
-        - Gains **+5% Enemy Damage Taken** per level from `Find Potion`
+        - Gains **+5% Damage Taken** per level from `Find Potion`
     - `War Cry`
         - Physical damage has been increased
     - `Battle Command`
