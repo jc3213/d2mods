@@ -251,6 +251,10 @@ This mod backported all possible changes inspired by Diablo II: Resurrected to D
         - Base duration increased from 20 seconds to **30** seconds
     - `Find Item`
         - Gains **+1% Chance** per level from `Find Potion`
+    - `Grim Ward`
+        - Gains **Slows Enemy: 11%-75%**
+        - Gains **Enemy Damage Taken: 20%**
+        - Gains **+5% Enemy Damage Taken** per level from `Find Potion`
     - `War Cry`
         - Physical damage has been increased
     - `Battle Command`
