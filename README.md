@@ -252,6 +252,7 @@ This mod backported all possible changes inspired by Diablo II: Resurrected to D
     - `Find Item`
         - Gains **+1% Chance** per level from `Find Potion`
     - `Grim Ward`
+        - Base radius increased from ~~2~~ to **4** yards
         - Gains **Slows Enemy: 11%-75%**
         - Gains **Enemy Damage Taken: 20%**
         - Gains **+5% Damage Taken** per level from `Find Potion`
